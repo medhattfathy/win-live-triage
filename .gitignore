@@ -1,0 +1,15 @@
+# Triage outputs & evidence archives (never commit real host telemetry)
+triage_output/
+Triage_*/
+*.zip
+*.sha256
+*.csv
+*.log
+report.html
+manifest.json
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
