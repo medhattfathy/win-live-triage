@@ -51,7 +51,7 @@
     .\Invoke-WinLiveTriage.ps1 -OutputDir C:\Temp\Triage -HoursBack 12 -SkipEventLogs -Zip -Quiet
 
 .NOTES
-    Author : Medhat Fathy (0xmedhat)
+    Author : Medhat Fathy (medhattfathy)
     License: MIT
 #>
 

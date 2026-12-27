@@ -1,6 +1,6 @@
 # win-live-triage
 
-Zero-dependency, **read-only Windows Live Triage collector** in a single PowerShell script by **Medhat Fathy (`0xmedhat`)** — built for **Tier-less SOC & DFIR** triage locally, via **Microsoft Defender Live Response**, or **CrowdStrike Falcon Real Time Response (RTR)**.
+Zero-dependency, **read-only Windows Live Triage collector** in a single PowerShell script by **Medhat Fathy (`medhattfathy`)** — built for **Tier-less SOC & DFIR** triage locally, via **Microsoft Defender Live Response**, or **CrowdStrike Falcon Real Time Response (RTR)**.
 
 ## Key Features
 
